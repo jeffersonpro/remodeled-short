@@ -1,0 +1,15 @@
+# Remodeled Short
+
+Ferramenta de edição de vídeos curtos verticais (9:16) no modelo de retenção
+estudado frame a frame: gancho com spoiler, flash de 1 frame, meme sozinho na
+tela com fundo sutil (tela preta ou grid sutil), apresentador, mal × bem, card
+CTA "comenta Jesus" no meio e palavra final gigante com fim seco para loop.
+
+- Legenda suave, entrando palavra por palavra conforme a fala.
+- Palavras marcantes com pop destacável, letra maior e verde #12EE9F.
+- Memes, efeitos sonoros e músicas das pastas do usuário no Drive
+  (CASPER CALLY - arquivos/MEMES e /Audio).
+
+Versão pública: https://muse.ai/s/remodeled-short-io6xpxlxsfyxt7xs/87Pfcflj5AoWRGqbxD9fgxWfaj_EZJzQlamceE6TNk0
+
+Abra o `index.html` no navegador para usar.
